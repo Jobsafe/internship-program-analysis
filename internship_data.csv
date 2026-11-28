@@ -1,0 +1,301 @@
+intern_id,department,duration_weeks,mentor_sessions_per_week,status,dropout_week,enrolled
+INT001,Data Analysis,8,4,Completed,,1
+INT002,Cloud Computing,4,0,Completed,,1
+INT003,Graphic Design,6,3,Completed,,1
+INT004,Data Analysis,6,4,Completed,,1
+INT005,Web Development,12,1,Dropped out,7.0,1
+INT006,Graphic Design,6,0,Completed,,1
+INT007,Data Analysis,6,4,Completed,,1
+INT008,Data Analysis,8,1,Completed,,1
+INT009,Web Development,6,4,Completed,,1
+INT010,Cloud Computing,4,1,Dropped out,1.0,1
+INT011,Cloud Computing,6,0,Dropped out,4.0,1
+INT012,Graphic Design,6,4,Completed,,1
+INT013,Digital Marketing,4,1,Completed,,1
+INT014,Data Analysis,6,1,Completed,,1
+INT015,Cloud Computing,6,2,Completed,,1
+INT016,Web Development,6,3,Completed,,1
+INT017,Digital Marketing,6,3,Dropped out,4.0,1
+INT018,Web Development,8,2,Completed,,1
+INT019,Data Analysis,6,2,Dropped out,2.0,1
+INT020,Digital Marketing,12,4,Completed,,1
+INT021,Data Analysis,12,1,Completed,,1
+INT022,Cloud Computing,6,4,Completed,,1
+INT023,Graphic Design,6,2,Completed,,1
+INT024,Graphic Design,6,1,Dropped out,1.0,1
+INT025,Data Analysis,8,1,Completed,,1
+INT026,Web Development,8,2,Completed,,1
+INT027,Cloud Computing,8,3,Dropped out,2.0,1
+INT028,Web Development,6,2,Completed,,1
+INT029,Web Development,8,2,Dropped out,4.0,1
+INT030,Data Analysis,6,3,Completed,,1
+INT031,Data Analysis,8,1,Completed,,1
+INT032,Graphic Design,4,0,Completed,,1
+INT033,Cloud Computing,8,2,Completed,,1
+INT034,Cloud Computing,12,3,Completed,,1
+INT035,Cloud Computing,4,4,Completed,,1
+INT036,Web Development,8,1,Dropped out,3.0,1
+INT037,Web Development,4,3,Completed,,1
+INT038,Cloud Computing,8,0,Dropped out,3.0,1
+INT039,Web Development,4,1,Completed,,1
+INT040,Digital Marketing,12,0,Completed,,1
+INT041,Cloud Computing,4,1,Dropped out,1.0,1
+INT042,Data Analysis,12,2,Completed,,1
+INT043,Data Analysis,8,0,Dropped out,2.0,1
+INT044,Cloud Computing,8,0,Completed,,1
+INT045,Data Analysis,8,1,Dropped out,3.0,1
+INT046,Data Analysis,8,1,Completed,,1
+INT047,Cloud Computing,12,1,Dropped out,8.0,1
+INT048,Cloud Computing,6,1,Dropped out,1.0,1
+INT049,Data Analysis,8,0,Completed,,1
+INT050,Web Development,4,1,Dropped out,1.0,1
+INT051,Web Development,8,2,Completed,,1
+INT052,Web Development,4,3,Completed,,1
+INT053,Data Analysis,8,1,Completed,,1
+INT054,Digital Marketing,8,2,Completed,,1
+INT055,Data Analysis,6,2,Dropped out,3.0,1
+INT056,Data Analysis,6,2,Completed,,1
+INT057,Cloud Computing,8,0,Dropped out,4.0,1
+INT058,Digital Marketing,8,0,Dropped out,4.0,1
+INT059,Web Development,6,1,Dropped out,3.0,1
+INT060,Web Development,8,1,Dropped out,4.0,1
+INT061,Digital Marketing,12,0,Completed,,1
+INT062,Cloud Computing,4,1,Completed,,1
+INT063,Digital Marketing,4,3,Completed,,1
+INT064,Data Analysis,4,2,Completed,,1
+INT065,Digital Marketing,8,3,Completed,,1
+INT066,Digital Marketing,6,3,Completed,,1
+INT067,Digital Marketing,8,3,Completed,,1
+INT068,Cloud Computing,8,1,Dropped out,1.0,1
+INT069,Web Development,6,1,Completed,,1
+INT070,Cloud Computing,12,0,Completed,,1
+INT071,Web Development,8,1,Dropped out,5.0,1
+INT072,Cloud Computing,6,1,Dropped out,2.0,1
+INT073,Graphic Design,6,3,Completed,,1
+INT074,Web Development,6,1,Completed,,1
+INT075,Web Development,4,0,Completed,,1
+INT076,Cloud Computing,4,1,Dropped out,2.0,1
+INT077,Cloud Computing,12,2,Completed,,1
+INT078,Digital Marketing,6,0,Completed,,1
+INT079,Digital Marketing,6,2,Completed,,1
+INT080,Data Analysis,8,4,Completed,,1
+INT081,Digital Marketing,8,0,Dropped out,4.0,1
+INT082,Cloud Computing,12,2,Dropped out,6.0,1
+INT083,Data Analysis,8,1,Dropped out,5.0,1
+INT084,Web Development,6,1,Completed,,1
+INT085,Web Development,6,2,Completed,,1
+INT086,Web Development,12,2,Completed,,1
+INT087,Data Analysis,8,4,Completed,,1
+INT088,Cloud Computing,12,1,Completed,,1
+INT089,Web Development,4,3,Completed,,1
+INT090,Digital Marketing,12,3,Completed,,1
+INT091,Web Development,8,2,Completed,,1
+INT092,Data Analysis,4,3,Completed,,1
+INT093,Cloud Computing,8,3,Completed,,1
+INT094,Cloud Computing,8,4,Completed,,1
+INT095,Cloud Computing,4,3,Dropped out,1.0,1
+INT096,Digital Marketing,6,1,Dropped out,2.0,1
+INT097,Cloud Computing,8,0,Dropped out,5.0,1
+INT098,Web Development,6,4,Completed,,1
+INT099,Web Development,6,2,Dropped out,1.0,1
+INT100,Graphic Design,6,3,Completed,,1
+INT101,Graphic Design,6,1,Completed,,1
+INT102,Data Analysis,12,1,Completed,,1
+INT103,Web Development,8,0,Dropped out,2.0,1
+INT104,Graphic Design,4,3,Completed,,1
+INT105,Data Analysis,12,0,Completed,,1
+INT106,Data Analysis,12,3,Dropped out,7.0,1
+INT107,Cloud Computing,6,1,Completed,,1
+INT108,Web Development,8,1,Completed,,1
+INT109,Web Development,4,0,Completed,,1
+INT110,Graphic Design,12,3,Completed,,1
+INT111,Cloud Computing,8,0,Completed,,1
+INT112,Web Development,8,1,Completed,,1
+INT113,Cloud Computing,4,4,Completed,,1
+INT114,Digital Marketing,12,0,Dropped out,10.0,1
+INT115,Web Development,4,2,Dropped out,1.0,1
+INT116,Graphic Design,4,3,Completed,,1
+INT117,Data Analysis,4,1,Dropped out,1.0,1
+INT118,Data Analysis,8,3,Dropped out,2.0,1
+INT119,Cloud Computing,4,1,Dropped out,2.0,1
+INT120,Digital Marketing,12,2,Completed,,1
+INT121,Digital Marketing,8,1,Dropped out,6.0,1
+INT122,Digital Marketing,4,1,Dropped out,2.0,1
+INT123,Web Development,4,2,Dropped out,2.0,1
+INT124,Cloud Computing,4,2,Completed,,1
+INT125,Web Development,8,4,Completed,,1
+INT126,Digital Marketing,8,1,Completed,,1
+INT127,Cloud Computing,4,0,Dropped out,2.0,1
+INT128,Web Development,8,4,Completed,,1
+INT129,Web Development,4,2,Completed,,1
+INT130,Digital Marketing,8,0,Dropped out,3.0,1
+INT131,Web Development,12,0,Dropped out,9.0,1
+INT132,Graphic Design,8,3,Completed,,1
+INT133,Digital Marketing,8,1,Completed,,1
+INT134,Cloud Computing,8,1,Completed,,1
+INT135,Digital Marketing,4,0,Dropped out,1.0,1
+INT136,Web Development,4,3,Dropped out,1.0,1
+INT137,Graphic Design,4,2,Dropped out,2.0,1
+INT138,Digital Marketing,6,4,Completed,,1
+INT139,Data Analysis,8,2,Dropped out,4.0,1
+INT140,Web Development,8,3,Completed,,1
+INT141,Digital Marketing,12,2,Completed,,1
+INT142,Digital Marketing,4,2,Completed,,1
+INT143,Graphic Design,8,2,Completed,,1
+INT144,Digital Marketing,4,1,Dropped out,1.0,1
+INT145,Cloud Computing,6,0,Dropped out,1.0,1
+INT146,Web Development,8,3,Completed,,1
+INT147,Cloud Computing,12,3,Completed,,1
+INT148,Digital Marketing,8,2,Completed,,1
+INT149,Cloud Computing,4,1,Completed,,1
+INT150,Web Development,8,1,Completed,,1
+INT151,Data Analysis,4,4,Dropped out,2.0,1
+INT152,Graphic Design,12,3,Completed,,1
+INT153,Web Development,8,3,Dropped out,3.0,1
+INT154,Digital Marketing,4,3,Completed,,1
+INT155,Web Development,4,1,Completed,,1
+INT156,Digital Marketing,4,1,Completed,,1
+INT157,Cloud Computing,12,0,Dropped out,2.0,1
+INT158,Digital Marketing,6,3,Completed,,1
+INT159,Data Analysis,8,1,Dropped out,4.0,1
+INT160,Data Analysis,8,2,Completed,,1
+INT161,Web Development,8,1,Dropped out,6.0,1
+INT162,Graphic Design,4,1,Dropped out,1.0,1
+INT163,Web Development,12,3,Completed,,1
+INT164,Web Development,6,4,Completed,,1
+INT165,Digital Marketing,8,3,Dropped out,3.0,1
+INT166,Cloud Computing,8,1,Completed,,1
+INT167,Data Analysis,8,3,Completed,,1
+INT168,Data Analysis,12,3,Completed,,1
+INT169,Cloud Computing,4,2,Completed,,1
+INT170,Graphic Design,6,4,Completed,,1
+INT171,Cloud Computing,6,3,Dropped out,4.0,1
+INT172,Digital Marketing,6,1,Completed,,1
+INT173,Web Development,4,1,Dropped out,1.0,1
+INT174,Graphic Design,4,2,Completed,,1
+INT175,Web Development,6,2,Completed,,1
+INT176,Web Development,6,0,Dropped out,4.0,1
+INT177,Cloud Computing,6,3,Dropped out,3.0,1
+INT178,Graphic Design,8,1,Completed,,1
+INT179,Graphic Design,8,2,Completed,,1
+INT180,Data Analysis,6,0,Dropped out,2.0,1
+INT181,Graphic Design,6,4,Completed,,1
+INT182,Graphic Design,4,0,Completed,,1
+INT183,Digital Marketing,8,3,Completed,,1
+INT184,Cloud Computing,6,0,Dropped out,1.0,1
+INT185,Data Analysis,4,1,Completed,,1
+INT186,Digital Marketing,6,2,Completed,,1
+INT187,Cloud Computing,6,4,Completed,,1
+INT188,Web Development,4,3,Completed,,1
+INT189,Data Analysis,8,1,Completed,,1
+INT190,Web Development,8,3,Dropped out,4.0,1
+INT191,Graphic Design,8,2,Completed,,1
+INT192,Web Development,8,4,Completed,,1
+INT193,Web Development,8,1,Dropped out,5.0,1
+INT194,Data Analysis,6,0,Dropped out,1.0,1
+INT195,Web Development,8,1,Completed,,1
+INT196,Web Development,6,0,Dropped out,3.0,1
+INT197,Digital Marketing,6,0,Completed,,1
+INT198,Graphic Design,8,2,Completed,,1
+INT199,Web Development,6,2,Dropped out,2.0,1
+INT200,Cloud Computing,6,0,Completed,,1
+INT201,Data Analysis,8,4,Completed,,1
+INT202,Graphic Design,12,2,Completed,,1
+INT203,Digital Marketing,12,3,Completed,,1
+INT204,Web Development,6,1,Completed,,1
+INT205,Web Development,6,1,Completed,,1
+INT206,Web Development,8,0,Dropped out,6.0,1
+INT207,Web Development,6,0,Dropped out,1.0,1
+INT208,Digital Marketing,8,1,Dropped out,6.0,1
+INT209,Web Development,6,3,Completed,,1
+INT210,Digital Marketing,4,2,Completed,,1
+INT211,Data Analysis,4,3,Completed,,1
+INT212,Digital Marketing,8,1,Completed,,1
+INT213,Web Development,4,2,Dropped out,3.0,1
+INT214,Data Analysis,6,3,Completed,,1
+INT215,Data Analysis,6,0,Completed,,1
+INT216,Data Analysis,4,2,Dropped out,1.0,1
+INT217,Web Development,6,3,Completed,,1
+INT218,Web Development,8,1,Completed,,1
+INT219,Graphic Design,4,1,Completed,,1
+INT220,Cloud Computing,8,2,Dropped out,3.0,1
+INT221,Cloud Computing,12,0,Dropped out,6.0,1
+INT222,Digital Marketing,6,2,Completed,,1
+INT223,Digital Marketing,4,1,Dropped out,2.0,1
+INT224,Graphic Design,8,3,Completed,,1
+INT225,Cloud Computing,4,1,Dropped out,2.0,1
+INT226,Graphic Design,6,1,Completed,,1
+INT227,Web Development,12,1,Completed,,1
+INT228,Digital Marketing,12,1,Dropped out,5.0,1
+INT229,Digital Marketing,8,1,Completed,,1
+INT230,Web Development,6,2,Completed,,1
+INT231,Web Development,8,0,Dropped out,5.0,1
+INT232,Cloud Computing,8,1,Completed,,1
+INT233,Graphic Design,6,1,Dropped out,1.0,1
+INT234,Digital Marketing,8,2,Dropped out,2.0,1
+INT235,Graphic Design,4,0,Dropped out,2.0,1
+INT236,Data Analysis,4,0,Dropped out,3.0,1
+INT237,Cloud Computing,6,1,Dropped out,4.0,1
+INT238,Data Analysis,4,4,Completed,,1
+INT239,Web Development,4,1,Dropped out,3.0,1
+INT240,Web Development,8,3,Dropped out,3.0,1
+INT241,Data Analysis,12,4,Completed,,1
+INT242,Data Analysis,8,2,Completed,,1
+INT243,Web Development,8,1,Completed,,1
+INT244,Digital Marketing,12,0,Completed,,1
+INT245,Digital Marketing,4,3,Completed,,1
+INT246,Graphic Design,6,4,Completed,,1
+INT247,Digital Marketing,6,1,Completed,,1
+INT248,Cloud Computing,4,3,Completed,,1
+INT249,Cloud Computing,8,1,Dropped out,1.0,1
+INT250,Cloud Computing,6,1,Dropped out,3.0,1
+INT251,Digital Marketing,6,1,Completed,,1
+INT252,Graphic Design,4,1,Dropped out,1.0,1
+INT253,Cloud Computing,4,2,Dropped out,2.0,1
+INT254,Web Development,12,4,Completed,,1
+INT255,Web Development,4,4,Completed,,1
+INT256,Data Analysis,4,0,Dropped out,1.0,1
+INT257,Data Analysis,6,2,Dropped out,4.0,1
+INT258,Web Development,6,3,Completed,,1
+INT259,Web Development,8,0,Dropped out,6.0,1
+INT260,Digital Marketing,6,3,Dropped out,2.0,1
+INT261,Web Development,4,1,Completed,,1
+INT262,Data Analysis,4,0,Dropped out,2.0,1
+INT263,Cloud Computing,8,4,Completed,,1
+INT264,Web Development,8,1,Dropped out,6.0,1
+INT265,Graphic Design,8,2,Completed,,1
+INT266,Web Development,8,4,Completed,,1
+INT267,Cloud Computing,8,1,Dropped out,2.0,1
+INT268,Web Development,4,1,Completed,,1
+INT269,Web Development,6,3,Completed,,1
+INT270,Web Development,6,1,Completed,,1
+INT271,Web Development,6,3,Dropped out,1.0,1
+INT272,Web Development,8,2,Dropped out,3.0,1
+INT273,Web Development,6,0,Completed,,1
+INT274,Digital Marketing,8,2,Dropped out,4.0,1
+INT275,Data Analysis,12,0,Dropped out,4.0,1
+INT276,Cloud Computing,6,1,Dropped out,1.0,1
+INT277,Cloud Computing,12,0,Dropped out,6.0,1
+INT278,Digital Marketing,8,4,Completed,,1
+INT279,Graphic Design,12,3,Completed,,1
+INT280,Graphic Design,6,1,Completed,,1
+INT281,Web Development,6,3,Completed,,1
+INT282,Web Development,6,3,Completed,,1
+INT283,Web Development,4,2,Completed,,1
+INT284,Web Development,6,0,Completed,,1
+INT285,Digital Marketing,12,1,Completed,,1
+INT286,Cloud Computing,8,3,Dropped out,3.0,1
+INT287,Web Development,4,1,Completed,,1
+INT288,Cloud Computing,6,2,Completed,,1
+INT289,Digital Marketing,4,2,Dropped out,1.0,1
+INT290,Web Development,4,4,Completed,,1
+INT291,Data Analysis,12,4,Completed,,1
+INT292,Web Development,6,2,Completed,,1
+INT293,Graphic Design,6,1,Dropped out,1.0,1
+INT294,Web Development,8,0,Dropped out,5.0,1
+INT295,Data Analysis,4,0,Dropped out,3.0,1
+INT296,Graphic Design,6,4,Completed,,1
+INT297,Graphic Design,8,0,Dropped out,4.0,1
+INT298,Data Analysis,8,2,Dropped out,5.0,1
+INT299,Data Analysis,12,3,Completed,,1
+INT300,Digital Marketing,8,0,Completed,,1
